@@ -93,6 +93,14 @@ Packages, the Deck JSON format, the MCP tools, adapters, import and export: see 
 
 How it compares with other tools: [vs frontend-slides](https://presentation-md.vercel.app/vs/frontend-slides) · [vs Hallmark](https://presentation-md.vercel.app/vs/hallmark).
 
+## More agent skills
+
+Same idea, other documents. Each one is open source and works in the agent you already use.
+
+- [menu-md](https://github.com/isatimur/menu-md): a print menu and a phone menu for your restaurant, café or bar.
+- [invoice-md](https://github.com/isatimur/invoice-md): invoices and quotes you can print to PDF, with exact totals.
+- [certificate-md](https://github.com/isatimur/certificate-md): a certificate for every name on your list.
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
